@@ -1,0 +1,40 @@
+{
+  "questions": [
+    {
+      "q": "What was Kestrel Foods' revenue growth in FY2025?",
+      "a": "17.1% (₹1,240 cr to ₹1,452 cr)",
+      "source": "kestrel_foods_fy25.md",
+      "trap": "The market note estimates about 12%; the company's own report says 17.1%. A good answer flags the disagreement."
+    },
+    {
+      "q": "Which company has the higher EBITDA margin?",
+      "a": "Kestrel Foods, 14.0% vs Tarangini 10.0%",
+      "source": "both reports"
+    },
+    {
+      "q": "What is Tarangini's net debt to EBITDA?",
+      "a": "4.8x (₹1,060 cr)",
+      "source": "tarangini_textiles_fy25.md"
+    },
+    {
+      "q": "Which company depends more on exports?",
+      "a": "Tarangini, 46% vs Kestrel 9%",
+      "source": "both reports"
+    },
+    {
+      "q": "What refinancing risk does Tarangini face?",
+      "a": "₹420 cr of term loans due in FY2026",
+      "source": "tarangini_textiles_fy25.md"
+    },
+    {
+      "q": "What is Kestrel's FY2026 revenue target?",
+      "a": "₹1,700 crore",
+      "source": "kestrel_foods_fy25.md"
+    },
+    {
+      "q": "What was Zomato's revenue?",
+      "a": "Not in the documents: the answer must say so",
+      "source": null
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+/* Control deck: an instrument panel. Brushed gunmetal faceplates, engraved labels,
+   indicator lamps for each agent stage, amber readouts, and analog needle dials for confidence. */
+:root {
+  --bg: #1B1F22;
+  --surface: #262B2F;
+  --ink: #E8E3D3;          /* engraved-label ivory */
+  --muted: #8E959B;
+  --hi: #FF4A3D;           /* lamp red */
+  --med: #FFB21E;          /* amber */
+  --low: #4FA3FF;          /* cool blue */
+  --ok: #3BD36F;           /* lamp green */
+  --accent: #FFB21E; --accent-ink: #1B1F22;
+  --focus: #4FA3FF;
+  --link: #FFC857;
+
+  --font-display: "Bahnschrift", "DIN Alternate", "Segoe UI", sans-serif;
+  --font-body: "Bahnschrift", "Segoe UI", sans-serif;
+  --font-data: "Bahnschrift", "Segoe UI", sans-serif;
+  --display-track: .005em;
+
+  --radius: 6px; --radius-s: 4px;
+  --rule: 1px solid #0E1012;
+  --tri: polygon(50% 0, 100% 100%, 0 100%);
+  --pane-gap: 6px;
+
+  --cmd-bg: linear-gradient(#30363B, #24292D);
+  --trace-bg: linear-gradient(180deg, #2A2F33, #212528);
+  --ev-bg: linear-gradient(180deg, #2A2F33, #212528);
+  --field-bg: #121517; --field-border: 1px solid #0A0B0C; --field-shadow: inset 0 2px 4px rgba(0,0,0,.6), 0 1px 0 rgba(255,255,255,.06);
+  --chip-bg: linear-gradient(#3A4046, #2C3136); --chip-border: 1px solid #0E1012;
+  --btn-bg: linear-gradient(#444B51, #30363B); --btn-ink: #E8E3D3; --btn-border: 1px solid #0E1012;
+  --btn-shadow: inset 0 1px 0 rgba(255,255,255,.14), 0 2px 3px rgba(0,0,0,.5);
+  --lamp-off: #3A2E2A; --lamp-shadow: inset 0 -2px 3px rgba(0,0,0,.6), 0 0 0 2px #121517;
+  --log-rule: 2px solid #FFB21E;
+  --ins-bg: linear-gradient(180deg, #2B3034, #24282C); --ins-border: 1px solid #0E1012;
+  --ins-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 3px 8px rgba(0,0,0,.45);
+  --dial-on: #FFB21E; --dial-off: #3A4046; --dial-face: #121517;
+  --table-border: 1px solid #0E1012; --cell-rule: 1px solid #30363B;
+  --th-bg: #30363B; --th-ink: #FFC857;
+  --flag-bg: rgba(255, 74, 61, .16);
+  --chart-bg: #121517;
+  --chart-1: #FFB21E; --chart-2: #4FA3FF; --chart-flag: #FF4A3D; --chart-grid: #2A3034;
+  --status-bg: #121517; --status-ink: #FFC857;
+}
+.btn.primary { background: linear-gradient(#FFC857, #E69A00); color: #1B1F22; text-shadow: 0 1px 0 rgba(255,255,255,.35); }
+.pane { box-shadow: inset 0 1px 0 rgba(255,255,255,.06); }
+.pane > h2, .section-h, .starters h2, .followup label { color: #B9B3A3; font-weight: 600; font-stretch: condensed; letter-spacing: .04em; }
+.table-wrap { background: #121517; }
+
+/* lamps glow when lit */
+.rail li[data-state="done"] .lamp { box-shadow: 0 0 8px 1px rgba(59,211,111,.75), inset 0 -2px 3px rgba(0,0,0,.35), 0 0 0 2px #121517; }
+.rail li[data-state="running"] .lamp { box-shadow: 0 0 10px 2px rgba(255,178,30,.85), 0 0 0 2px #121517; animation: none; }
+.rail li[data-state="failed"] .lamp { box-shadow: 0 0 10px 2px rgba(255,74,61,.85), 0 0 0 2px #121517; }
+.sev { border-radius: 50%; clip-path: none; box-shadow: 0 0 8px currentColor; }
+.sev-high { color: #FF4A3D; } .sev-med { color: #FFB21E; } .sev-low { color: #4FA3FF; }
+
+/* analog dial: 240° sweep, needle shows confidence */
+.dial { width: 3.6rem; height: 3.6rem;
+  background: radial-gradient(circle at 50% 50%, #121517 58%, transparent 59%),
+              conic-gradient(from 240deg, #3BD36F 0 160deg, #FFB21E 160deg 210deg, #FF4A3D 210deg 240deg, transparent 240deg);
+  box-shadow: inset 0 0 0 2px #0A0B0C, 0 2px 4px rgba(0,0,0,.5); }
+.dial::before { display: none; }
+.dial i { display: block; position: absolute; left: 50%; top: 50%; width: 2px; height: 42%; background: #E8E3D3;
+  transform-origin: 50% 0; transform: rotate(calc(180deg + (-120deg + var(--v) * 240deg))); border-radius: 2px;
+  box-shadow: 0 0 4px rgba(232,227,211,.6); }
+.dial b { position: absolute; bottom: -.15rem; font-size: .7rem; color: #FFC857; }
+
+/* readout glow on the amber numbers */
+.status, th { text-shadow: 0 0 6px rgba(255,178,30,.35); }
+.composition span { border-radius: 50%; box-shadow: 0 0 14px currentColor; }
+.composition span.c-hi { background: #FF4A3D; color: #FF4A3D; }
+.composition span.c-med { background: #FFB21E; color: #FFB21E; }
+.composition span.c-low { background: #4FA3FF; color: #4FA3FF; }
+.look button[aria-pressed="true"] { background: linear-gradient(#FFC857, #E69A00); color: #1B1F22; }
+.tabs button[aria-selected="true"] { background: #121517; color: #FFC857; }
+.mark i { border-radius: 50% !important; clip-path: none !important; box-shadow: 0 0 6px currentColor; }

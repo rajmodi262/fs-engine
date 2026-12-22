@@ -1,0 +1,80 @@
+{
+  "rows": 30,
+  "true_companies": 29,
+  "duplicates": [
+    [
+      "Swiggy",
+      "Bundl Technologies (Swiggy)"
+    ]
+  ],
+  "old_names": {
+    "Grofers": "Blinkit"
+  },
+  "blank_cells": [
+    {
+      "company": "Zomato",
+      "field": "hq_city",
+      "true_value": "Gurugram"
+    },
+    {
+      "company": "CRED",
+      "field": "founded",
+      "true_value": 2018
+    },
+    {
+      "company": "Zerodha",
+      "field": "hq_city",
+      "true_value": "Bengaluru"
+    },
+    {
+      "company": "Zerodha",
+      "field": "sector",
+      "true_value": "Fintech"
+    },
+    {
+      "company": "Pine Labs",
+      "field": "founded",
+      "true_value": 1998
+    },
+    {
+      "company": "Meesho",
+      "field": "sector",
+      "true_value": "E-commerce"
+    },
+    {
+      "company": "Rapido",
+      "field": "hq_city",
+      "true_value": "Bengaluru"
+    },
+    {
+      "company": "Zoho",
+      "field": "founded",
+      "true_value": 1996
+    },
+    {
+      "company": "InMobi",
+      "field": "sector",
+      "true_value": "Adtech"
+    },
+    {
+      "company": "Dream11",
+      "field": "hq_city",
+      "true_value": "Mumbai"
+    },
+    {
+      "company": "Delhivery",
+      "field": "founded",
+      "true_value": 2011
+    },
+    {
+      "company": "Cars24",
+      "field": "hq_city",
+      "true_value": "Gurugram"
+    },
+    {
+      "company": "Licious",
+      "field": "sector",
+      "true_value": "D2C food"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+Order ID,Order Date,Customer Name,City,Region,Product,Units,Amount,Sales Rep
+ORD-10219,2025-11-19,Reliance Retail Ltd,Pune,West,Protein Bar,110,8.4k,Neha
+ORD-10035,2025-06-06,Zepto,Pune,West,Green Tea 100g,53,11.7k,N/A
+ORD-10390,2025-07-15,Tata Consumer,Bangaluru,South,Oat Milk 1L,60,Rs. 11353,Rohan
+ORD-10308,2025-04-04,dmart,Hyderabad,South,Cold Brew 250ml,39,5030,Vikram
+ORD-10085,"Dec 28, 2025",RELIANCE RETAIL,Bangaluru,South,Oat Milk 1L,125,25321,Vikram
+ORD-10384,"May 25, 2025",D-Mart,Bengaluru,South,Trail Mix 200g,96,"₹15,023",Vikram
+ORD-10025,"Jan 21, 2025",Zepto Private Limited,hyderabad,South,Trail Mix 200g,70,10701,Vikram
+ORD-10239,"Dec 21, 2025",Zepto Private Limited,pune,West,Green Tea 100g,111,"₹21,703",Neha
+ORD-10202,"Jul 11, 2025",nykaa ,Delhi,North,Oat Milk 1L,98,19.7k,Rohan
+ORD-10341,2025-03-19,Big Basket,pune,West,Cold Brew 250ml,77,8704,N/A
+ORD-10148,"Oct 06, 2025",swiggy instamart,Mumbai,West,Trail Mix 200g,36,5.4k,Neha
+ORD-10131,"Nov 30, 2025",reliance retail,Pune,West,Trail Mix 200g,97,Rs. 13824,Neha
+ORD-10220,"Sep 05, 2025",Reliance Retail Ltd,Hyderabad,South,Trail Mix 200g,85,12.8k,Neha
+ORD-10335,04-Sep-2025,bigbasket,null,South,Cold Brew 250ml,107,11944,Neha
+ORD-10151,2025-05-31,Tata Consumer,pune,West,Cold Brew 250ml,64,7313,Rohan
+ORD-10077,"Jun 18, 2025",swiggy instamart, MUMBAI,West,Protein Bar,99,7808,Rohan
+ORD-10364,06-Jul-2025,Zepto Private Limited,pune,West,Green Tea 100g,96,21271,N/A
+ORD-10410,2025-07-30,meesho,Delhi,North,Protein Bar,55,4626,Neha
+ORD-10354,21-Feb-2025,bigbasket,pune,West,Cold Brew 250ml,80,Rs. 10141,Asha
+ORD-10402,21-Jan-2025,Nykaa,Pune,West,Green Tea 100g,67,13.1k,Rohan
+ORD-10228,"Apr 29, 2025",Reliance Retail Pvt. Ltd.,Mumbai,West,Oat Milk 1L,80,15.9k,N/A
+ORD-10075,14/01/2025,swiggy instamart,Hyderabad,South,Green Tea 100g,37,7262,Vikram
+ORD-10289,2025-02-01,Tata Consumer,hyderabad,South,Trail Mix 200g,53,"₹7,867",Neha
+ORD-10395,2025-05-26,nykaa ,delhi,North,Cold Brew 250ml,70,Rs. 8561,Rohan
+ORD-10056,28/02/2025,nykaa ,hyderabad,South,Trail Mix 200g,67,Rs. 9746,Vikram
+ORD-10416,29-Jul-2025,D-Mart,New Delhi,North,Green Tea 100g,74,Rs. 15917,Neha
+ORD-10015,"Oct 09, 2025",Nykaa,New Delhi,North,Oat Milk 1L,103,18521,Vikram
+ORD-10333,08-Nov-2025,Reliance Retail Pvt. Ltd.,delhi,North,Green Tea 100g,96,21144,Neha
+ORD-10294,2025-02-22,Zepto,Mumbai,West,Oat Milk 1L,69,12086,Neha
+ORD-10012,31-May-2025,bigbasket,Bengaluru,South,Cold Brew 250ml,56,7.2k,Asha
+ORD-10259,28-Mar-2025,Big Basket,hyderabad,South,Trail Mix 200g,56,8163,Rohan
+ORD-10084,2025-10-06,swiggy instamart,Bengaluru,South,Trail Mix 200g,60,9532,N/A
+ORD-10128,"Nov 05, 2025",Big Basket,New Delhi,North,Protein Bar,110,8202,N/A
+ORD-10129,"Aug 14, 2025",swiggy instamart,bengaluru,South,Protein Bar,108,8.0k,Neha
+ORD-10106,2025-10-28,tata consumer,Hyderabad,South,Protein Bar,97,"₹7,547",Vikram
+ORD-10404,06/10/2025,bigbasket,bengaluru,South,Trail Mix 200g,74,Rs. 10884,Vikram
+ORD-10002,"May 23, 2025",ZEPTO,pune,West,Trail Mix 200g,75,"₹11,800",Neha
+ORD-10262,22-Dec-2025,dmart,Hyderabad,South,Green Tea 100g,111,24989,Asha
+ORD-10159,13/09/2025,Tata Consumer Products Ltd,mumbai,West,Protein Bar,89,7140,Vikram
+ORD-10343,"Mar 08, 2025",nykaa ,pune,West,Cold Brew 250ml,70,8554,N/A
+ORD-10126,05-May-2025,tata consumer,pune,West,Cold Brew 250ml,58,"₹6,491",Vikram
+ORD-10168,02-Aug-2025,bigbasket,delhi,North,Trail Mix 200g,80,Rs. 12747,N/A
+ORD-10164,2025-03-07,Meesho,hyderabad,South,Green Tea 100g,91,19.5k,Asha
+ORD-10381,2025-04-05,swiggy instamart,hyderabad,South,Protein Bar,85,"₹6,822",Vikram
+ORD-10197,2025-10-03,DMart,Hyderabad,South,Oat Milk 1L,81,16.1k,Rohan
+ORD-10253,14-Nov-2025,Nykaa,bengaluru,South,Oat Milk 1L,84,"₹14,820",N/A
+ORD-10109,24/04/2025,tata consumer,pune,West,Trail Mix 200g,81,Rs. 13016,Asha
+ORD-10189,30-Nov-2025,D-Mart,pune,West,Oat Milk 1L,107,19.4k,N/A
+ORD-10281,08/07/2025,Meesho,Hyderabad,South,Protein Bar,87,6578,Asha
+ORD-10287,02/05/2025,Tata Consumer,New Delhi,North,Trail Mix 200g,54,"₹7,996",Asha
+ORD-10046,2025-09-16,swiggy instamart,pune,West,Trail Mix 200g,51,"₹7,584",
+ORD-10315,2025-10-09,Reliance Retail Ltd,pune,West,Trail Mix 200g,132,"₹20,877",Asha
+ORD-10141,10/07/2025,bigbasket, MUMBAI,West,Oat Milk 1L,84,16099,Neha
+ORD-10231,16-Aug-2025,Tata Consumer,Mumbai,West,Green Tea 100g,76,"₹15,602",N/A
+ORD-10369,2025-12-21,Meesho,hyderabad,South,Protein Bar,102,8.3k,Rohan
+ORD-10213,08/04/2025,bigbasket,mumbai,West,Protein Bar,68,5842,Rohan
+ORD-10237,23-Jul-2025,meesho,Bangaluru,South,Protein Bar,95,8170,Neha
+ORD-10011,02-Nov-2025,tata consumer,Pune,West,Oat Milk 1L,92,18.9k,Asha
+ORD-10342,11/02/2025,Nykaa,bengaluru,South,Protein Bar,40,"₹3,035",Vikram
+ORD-10207,30-Apr-2025,Nykaa Pvt Ltd,hyderabad,South,Green Tea 100g,66,"₹14,560",Vikram
+ORD-10408,2025-03-24,Nykaa,Hyderabad,South,Trail Mix 200g,83,"₹13,228",Vikram
+ORD-10009,07-May-2025,Nykaa Pvt Ltd,Bangaluru,South,Protein Bar,87,Rs. 7233,Rohan
+ORD-10218,28/03/2025,Meesho,Delhi,North,Green Tea 100g,83,16549,Asha
+ORD-10405,07/09/2025,dmart,Bengaluru,South,Green Tea 100g,79,Rs. 17367,Vikram
+ORD-10301,07-May-2025,Zepto Private Limited,New Delhi,North,Cold Brew 250ml,78,"₹9,595",Vikram
+ORD-10139,"May 26, 2025",Zepto,Pune,West,Trail Mix 200g,103,"₹16,074",N/A
+ORD-10149,04/02/2025,bigbasket, MUMBAI,West,Green Tea 100g,63,12901,Vikram
+ORD-10057,22-Feb-2025,tata consumer,Hyderabad,South,Protein Bar,55,4539,Rohan
+ORD-10323,18/03/2025,DMart, MUMBAI,West,Oat Milk 1L,80,14344,Neha
+ORD-10418,26/06/2025,bigbasket,Bengaluru,South,Trail Mix 200g,80,Rs. 11305,Vikram
+ORD-10304,2025-09-02,ZEPTO, MUMBAI,West,Trail Mix 200g,127,"₹18,140",Neha
+ORD-10355,2025-03-12,Tata Consumer Products Ltd,mumbai,West,Cold Brew 250ml,35,4310,Rohan
+ORD-10023,01/06/2025,Meesho,New Delhi,North,Protein Bar,79,"₹6,035",Asha
+ORD-10152,10/05/2025,dmart,hyderabad,South,Oat Milk 1L,100,"₹18,350",Neha
+ORD-10291,2025-10-02,swiggy instamart,pune,West,Cold Brew 250ml,97,Rs. 11376,Asha
+ORD-10267,01/01/2025,DMart, MUMBAI,West,Cold Brew 250ml,68,"₹7,786",N/A
+ORD-10329,22-Aug-2025,reliance retail,delhi,North,Cold Brew 250ml,82,Rs. 9132,N/A
+ORD-10232,20/09/2025,meesho,hyderabad,South,Trail Mix 200g,83,"₹12,159",N/A
+ORD-10145,"Mar 18, 2025",Reliance Retail Ltd,bengaluru,South,Protein Bar,101,"₹8,143",Asha
+ORD-10419,25/07/2025,Tata Consumer,delhi,North,Trail Mix 200g,63,9883,Asha
+ORD-10236,2025-06-21,D-Mart,bengaluru,South,Oat Milk 1L,47,9.1k,Vikram
+ORD-10122,2025-01-24,meesho,Hyderabad,South,Green Tea 100g,72,14043,Neha
+ORD-10268,03/03/2025,reliance retail,mumbai,West,Green Tea 100g,87,"₹17,195",Asha
+ORD-10208,2025-05-21,Zepto Private Limited,pune,West,Green Tea 100g,115,25.6k,Asha
+ORD-10366,"Mar 26, 2025",Swiggy Instamart,mumbai,West,Cold Brew 250ml,35,4.4k,Vikram
+ORD-10256,2025-10-05,Big Basket,Hyderabad,South,Green Tea 100g,92,19997,Vikram
+ORD-10362,"Feb 10, 2025",D-Mart,pune,West,Protein Bar,34,"₹2,697",N/A
+ORD-10028,06/10/2025,bigbasket,New Delhi,North,Oat Milk 1L,82,"₹16,795",Asha
+ORD-10048,2025-03-12,Swiggy Instamart,hyderabad,South,Cold Brew 250ml,79,Rs. 8953,Rohan
+ORD-10278,2025-08-11,Reliance Retail Ltd,Delhi,North,Cold Brew 250ml,102,11369,Asha
+ORD-10082,2025-05-05,DMart,pune,West,Oat Milk 1L,65,11739,N/A
+ORD-10368,"Aug 19, 2025",Reliance Retail Ltd,Hyderabad,South,Cold Brew 250ml,60,7.2k,N/A
+ORD-10254,01/08/2025,Meesho,pune,West,Oat Milk 1L,79,"₹14,211",Vikram
+ORD-10248,2025-04-12,DMart,mumbai,West,Trail Mix 200g,53,7320,Asha
+ORD-10400,30-Aug-2025,BigBasket,hyderabad,South,Trail Mix 200g,78,11.5k,Asha
+ORD-10071,10/10/2025,nykaa ,delhi,North,Protein Bar,87,6.5k,N/A
+ORD-10052,"Oct 16, 2025",reliance retail,Pune,West,Trail Mix 200g,86,"₹12,753",Neha
+ORD-10334,27/08/2025,Meesho,Bangaluru,South,Protein Bar,76,6200,Neha
+ORD-10303,2025-09-10,nykaa ,Hyderabad,South,Protein Bar,102,"₹8,215",Vikram
+ORD-10070,06/06/2025,BigBasket,Hyderabad,South,Oat Milk 1L,72,"₹14,687",Asha
+ORD-10142,2025-08-19,Tata Consumer Products Ltd,delhi,North,Green Tea 100g,92,19127,N/A
+ORD-10029,2025-02-24,nykaa ,bengaluru,South,N/A,42,5.2k,Neha
+ORD-10285,"Aug 26, 2025",BigBasket,Hyderabad,South,Protein Bar,68,"₹5,325",N/A
+ORD-10224,11/08/2025,Nykaa Pvt Ltd,Mumbai,West,Oat Milk 1L,74,"₹15,134",Rohan
+ORD-10378,2025-08-18,Zepto Private Limited,New Delhi,North,Green Tea 100g,96,"₹19,150",Asha
+ORD-10055,2025-08-31,nykaa ,New Delhi,North,Protein Bar,83,"₹6,820",Neha
+ORD-10098,"Mar 14, 2025",tata consumer,pune,West,Cold Brew 250ml,69,"₹8,514",N/A
+ORD-10258,2025-12-30,Zepto,Hyderabad,South,Green Tea 100g,81,17.3k,Rohan
+ORD-10125,2025-01-11,bigbasket,mumbai,West,Oat Milk 1L,70,14292,Neha
+ORD-10330,"May 04, 2025",dmart, MUMBAI,West,Cold Brew 250ml,58,"₹6,601",Vikram
+ORD-10096,"Jul 06, 2025",Meesho,Mumbai,West,Trail Mix 200g,80,"₹11,607",Rohan
+ORD-10062,"Jul 28, 2025",ZEPTO,Mumbai,West,Protein Bar,50,"₹4,122",Vikram
+ORD-10374,2025-03-16,Tata Consumer Products Ltd, MUMBAI,West,Oat Milk 1L,74,"₹13,536",Asha
+ORD-10328,"Jan 29, 2025",Meesho,Hyderabad,South,Green Tea 100g,52,"₹10,590",Vikram
+ORD-10271,"Jul 16, 2025",nykaa ,Mumbai,West,Trail Mix 200g,91,"₹13,326",Asha
+ORD-10309,2025-06-27,Swiggy Instamart, MUMBAI,West,Protein Bar,53,4.6k,Neha
+ORD-10036,23-May-2025,Swiggy Instamart,Bengaluru,South,Cold Brew 250ml,62,7654,Neha
+ORD-10290,20/08/2025,DMart,Bengaluru,South,Green Tea 100g,83,"₹16,601",N/A
+ORD-10017,2025-12-29,Zepto,Mumbai,West,Cold Brew 250ml,84,10291,Asha
+ORD-10108,16/05/2025,swiggy instamart,mumbai,West,Protein Bar,103,8274,Rohan
+ORD-10229,"Oct 11, 2025",Meesho,New Delhi,North,Green Tea 100g,76,17.1k,N/A
+ORD-10104,06-Oct-2025,Swiggy Instamart,Mumbai,West,Green Tea 100g,111,21671,N/A
+ORD-10370,03-Aug-2025,swiggy instamart,hyderabad,South,N/A,123,24351,N/A
+ORD-10000,06/05/2025,tata consumer,mumbai,West,Green Tea 100g,79,"₹17,059",Asha
+ORD-10001,2025-11-05,Zepto Private Limited,New Delhi,North,Trail Mix 200g,121,16775,N/A
+ORD-10391,13-Dec-2025,BigBasket,New Delhi,North,Green Tea 100g,112,24976,Vikram
+ORD-10019,"Jul 01, 2025",tata consumer,Mumbai,West,-,73,13.7k,Asha
+ORD-10066,29-Dec-2025,Nykaa Pvt Ltd,Bengaluru,South,Cold Brew 250ml,81,10.5k,N/A
+ORD-10192,"Aug 28, 2025",meesho,New Delhi,North,Trail Mix 200g,79,"₹11,529",Neha
+ORD-10174,"Feb 25, 2025",Big Basket,Hyderabad,South,Cold Brew 250ml,32,Rs. 3980,Rohan
+ORD-10078,11/06/2025,RELIANCE RETAIL,pune,West,Cold Brew 250ml,77,"₹9,643",Rohan
+ORD-10144,2025-01-20,swiggy instamart,delhi,North,Protein Bar,55,4.5k,Asha
+ORD-10022,"Jan 31, 2025",meesho,delhi,North,Oat Milk 1L,63,11.8k,Rohan
+ORD-10306,"Feb 21, 2025",swiggy instamart,pune,West,Trail Mix 200g,57,"₹9,201",Rohan
+ORD-10375,"Jan 17, 2025",BigBasket,New Delhi,North,Trail Mix 200g,65,9530,Rohan
+ORD-10088,05-Oct-2025,DMart,Bangaluru,South,Oat Milk 1L,96,"₹18,623",Asha
+ORD-10162,2025-01-14,Nykaa Pvt Ltd,Delhi,North,Oat Milk 1L,47,"₹8,883",N/A
+ORD-10136,"Jun 08, 2025",Swiggy Instamart,Mumbai,West,Green Tea 100g,83,18678,Vikram
+ORD-10275,08/01/2025,Reliance Retail Ltd,hyderabad,South,Cold Brew 250ml,59,6.8k,Rohan
+ORD-10385,19/02/2025,Swiggy Instamart,Hyderabad,South,Cold Brew 250ml,69,7.8k,Vikram
+ORD-10116,19-Apr-2025,tata consumer,hyderabad,South,Trail Mix 200g,83,"₹13,142",Neha
+ORD-10045,08/05/2025,meesho,Mumbai,West,-,101,16162,Rohan
+ORD-10250,"Nov 09, 2025",Swiggy Instamart,hyderabad,South,Oat Milk 1L,86,15953,Rohan
+ORD-10414,2025-12-23,DMart,bengaluru,South,Trail Mix 200g,79,11.4k,Rohan
+ORD-10338,2025-06-03,meesho,Bengaluru,South,Trail Mix 200g,97,Rs. 15426,Neha
+ORD-10174,"Feb 25, 2025",Big Basket,Hyderabad,South,Cold Brew 250ml,32,Rs. 3980,Rohan
+ORD-10311,"Jul 13, 2025",Nykaa,pune,West,Oat Milk 1L,87,16137,
+ORD-10322,14-Feb-2025,bigbasket,bengaluru,South,Cold Brew 250ml,52,6066,Asha
+ORD-10119,12-Jul-2025,Tata Consumer,hyderabad,South,Protein Bar,90,"₹7,108",Neha
+ORD-10310,18/04/2025,Meesho,Mumbai,West,Green Tea 100g,72,Rs. 14531,N/A
+ORD-10238,2025-07-06,dmart,Bangaluru,South,Oat Milk 1L,98,"₹18,895",N/A
+ORD-10389,25-Dec-2025,tata consumer,Hyderabad,South,Cold Brew 250ml,101,"₹12,795",Neha
+ORD-10008,25-Jul-2025,Zepto, MUMBAI,West,Green Tea 100g,79,Rs. 17766,N/A
+ORD-10007,2025-05-19,Nykaa Pvt Ltd,pune,West,Oat Milk 1L,50,10244,Asha
+ORD-10043,01/09/2025,RELIANCE RETAIL,mumbai,West,Protein Bar,84,6840,Rohan
+ORD-10170,26/06/2025,nykaa ,Bengaluru,South,Green Tea 100g,87,Rs. 17892,Neha
+ORD-10033,2025-11-14,Swiggy Instamart,Hyderabad,South,Oat Milk 1L,100,19758,Asha
+ORD-10233,2025-05-05,dmart,mumbai,West,Trail Mix 200g,77,"₹11,683",Neha
+ORD-10331,2025-01-15,bigbasket,Mumbai,West,Green Tea 100g,80,16495,Vikram
+ORD-10240,"Aug 05, 2025",Zepto Private Limited,bengaluru,South,Protein Bar,85,7.3k,N/A
+ORD-10063,"Dec 06, 2025",dmart,New Delhi,North,Green Tea 100g,98,"₹20,849",Rohan
+ORD-10209,"Jun 13, 2025",Swiggy Instamart,pune,West,Trail Mix 200g,94,Rs. 14543,Rohan
+ORD-10367,2025-08-23,tata consumer,pune,West,Protein Bar,85,"₹7,153",N/A
+ORD-10099,05-Mar-2025,RELIANCE RETAIL,Bangaluru,South,Trail Mix 200g,56,8339,Asha
+ORD-10319,"Oct 11, 2025",dmart,hyderabad,South,Protein Bar,95,7066,N/A
+ORD-10039,"Sep 17, 2025",swiggy instamart,mumbai,West,Green Tea 100g,115,23.4k,Rohan
+ORD-10158,10-Jul-2025,nykaa ,pune,West,Green Tea 100g,74,14.6k,Vikram
+ORD-10296,"Mar 04, 2025",Nykaa Pvt Ltd,mumbai,West,Green Tea 100g,88,Rs. 17498,N/A
+ORD-10178,13-Jun-2025,Nykaa Pvt Ltd,bengaluru,South,Trail Mix 200g,106,16.5k,Rohan
+ORD-10357,2025-12-23,Nykaa,mumbai,West,Protein Bar,112,9285,N/A
+ORD-10360,04/09/2025,Tata Consumer,Pune,West,Protein Bar,71,5.6k,N/A
+ORD-10183,2025-07-12,swiggy instamart,pune,West,Trail Mix 200g,80,11.6k,Neha
+ORD-10325,19/06/2025,dmart,mumbai,West,Oat Milk 1L,58,11356,Neha
+ORD-10013,2025-04-12,bigbasket,Hyderabad,South,Trail Mix 200g,79,11.2k,N/A
+ORD-10350,"Dec 06, 2025",BigBasket,Pune,West,Cold Brew 250ml,71,"₹8,794",Asha
+ORD-10318,15/05/2025,Nykaa,Pune,West,Cold Brew 250ml,61,"₹7,715",Neha
+ORD-10336,"Sep 22, 2025",bigbasket,delhi,North,Protein Bar,90,7.6k,Asha
+ORD-10272,04/11/2025,Zepto Private Limited,hyderabad,South,Trail Mix 200g,90,"₹14,453",Rohan
+ORD-10026,22/07/2025,Swiggy Instamart,delhi,North,Green Tea 100g,98,20.4k,Rohan
+ORD-10200,"Oct 14, 2025",meesho,Hyderabad,South,Cold Brew 250ml,58,7209,Rohan
+ORD-10196,2025-07-08,Big Basket,N/A,West,Green Tea 100g,71,14036,Neha
+ORD-10053,"Jun 22, 2025",ZEPTO,pune,West,Green Tea 100g,71,"₹15,533",Asha
+ORD-10212,2025-12-11,RELIANCE RETAIL,Bengaluru,South,Oat Milk 1L,91,16108,Neha
+ORD-10179,01-Sep-2025,meesho,Hyderabad,South,Green Tea 100g,133,29341,Rohan
+ORD-10064,19-May-2025,Swiggy Instamart,Bangaluru,South,Oat Milk 1L,70,13.8k,Vikram
+ORD-10169,"Dec 19, 2025",Big Basket,pune,West,Cold Brew 250ml,92,Rs. 10263,Neha
+ORD-10060,"Feb 14, 2025",Big Basket,Bengaluru,South,Protein Bar,62,Rs. 5159,Neha
+ORD-10302,01-Apr-2025,dmart,Bengaluru,South,Protein Bar,73,6062,Neha
+ORD-10032,10/10/2025,Reliance Retail Pvt. Ltd.,Bengaluru,South,Trail Mix 200g,95,13.8k,N/A
+ORD-10005,"Apr 30, 2025",ZEPTO,bengaluru,South,Cold Brew 250ml,96,12.2k,Neha
+ORD-10396,2025-10-17,BigBasket,hyderabad,South,N/A,60,"₹5,152",Vikram
+ORD-10223,"Feb 17, 2025",bigbasket,mumbai,West,Cold Brew 250ml,52,"₹6,145",Asha
+ORD-10373,"Oct 15, 2025",swiggy instamart,mumbai,West,Green Tea 100g,63,13188,Rohan
+ORD-10115,"Jul 01, 2025",Swiggy Instamart,mumbai,West,Oat Milk 1L,74,14.9k,Neha
+ORD-10347,2025-04-27,Nykaa,Pune,West,Cold Brew 250ml,69,7.9k,Vikram
+ORD-10150,"Jun 23, 2025",RELIANCE RETAIL,Bangaluru,South,Trail Mix 200g,2050,"₹410,000",Vikram
+ORD-10191,18-Oct-2025,Reliance Retail Pvt. Ltd.,mumbai,West,Green Tea 100g,106,22626,Rohan
+ORD-10298,"Jul 30, 2025",Zepto,bengaluru,South,Oat Milk 1L,96,"₹17,037",Rohan
+ORD-10416,29-Jul-2025,D-Mart,New Delhi,North,Green Tea 100g,74,Rs. 15917,Neha
+ORD-10069,2025-08-02,Zepto Private Limited,mumbai,West,Trail Mix 200g,85,Rs. 12967,N/A
+ORD-10101,13/03/2025,Big Basket,pune,West,Cold Brew 250ml,53,"₹5,897",Vikram
+ORD-10165,05-Jun-2025,tata consumer,Hyderabad,South,Protein Bar,56,"₹4,240",Rohan
+ORD-10154,10-Feb-2025,Big Basket,Mumbai,West,Oat Milk 1L,12,"₹2,163",Neha
+ORD-10279,25-Sep-2025,Nykaa,pune,West,Green Tea 100g,103,"₹21,690",Neha
+ORD-10386,"Oct 03, 2025",dmart,Mumbai,West,Protein Bar,107,8891,Vikram
+ORD-10286,27-Jun-2025,Reliance Retail Ltd,New Delhi,North,Trail Mix 200g,59,Rs. 8156,Neha
+ORD-10167,06/11/2025,Nykaa,Delhi,North,Trail Mix 200g,75,"₹10,958",Rohan
+ORD-10081,2025-03-02,ZEPTO, MUMBAI,West,Oat Milk 1L,64,"₹12,447",Neha
+ORD-10080,2025-01-15,meesho,Pune,West,Cold Brew 250ml,87,10.0k,Asha
+ORD-10058,08/08/2025,RELIANCE RETAIL,bengaluru,South,Trail Mix 200g,80,"₹12,283",Neha
+ORD-10087,08-Feb-2025,nykaa ,pune,West,Protein Bar,62,4.9k,Neha
+ORD-10041,24-Oct-2025,Big Basket,delhi,North,Oat Milk 1L,80,Rs. 15459,Vikram
+ORD-10263,"Oct 01, 2025",Meesho,bengaluru,South,Cold Brew 250ml,83,"₹9,797",Neha
+ORD-10018,"Apr 20, 2025",Zepto,bengaluru,South,Oat Milk 1L,44,8871,Vikram
+ORD-10371,05-Nov-2025,Nykaa Pvt Ltd,New Delhi,North,Oat Milk 1L,87,17059,Rohan
+ORD-10146,"Nov 24, 2025",Reliance Retail Ltd,New Delhi,North,,98,17.5k,Vikram
+ORD-10156,2025-02-08,DMart,Bengaluru,South,Cold Brew 250ml,57,6854,N/A
+ORD-10225,08-Feb-2025,Meesho,Bengaluru,South,Cold Brew 250ml,53,6548,Neha
+ORD-10305,2025-10-28,Reliance Retail Ltd, MUMBAI,West,Protein Bar,90,7436,-
+ORD-10086,"Sep 15, 2025",Meesho, MUMBAI,West,Protein Bar,102,7638,Asha
+ORD-10206,"Dec 11, 2025",RELIANCE RETAIL,Pune,West,Trail Mix 200g,94,14.6k,Asha
+ORD-10163,29/07/2025,Meesho,hyderabad,South,Oat Milk 1L,98,19.6k,N/A
+ORD-10042,2025-05-26,meesho,Delhi,North,Cold Brew 250ml,49,5725,Vikram
+ORD-10352,17/04/2025,Reliance Retail Ltd,Hyderabad,South,Oat Milk 1L,64,11643,N/A
+ORD-10037,"Jan 20, 2025",nykaa ,hyderabad,South,Green Tea 100g,2000,"₹400,000",Rohan
+ORD-10337,03/08/2025,Meesho,bengaluru,South,Green Tea 100g,45,9306,Vikram
+ORD-10118,04/01/2025,BigBasket,Bangaluru,South,Green Tea 100g,67,14.4k,Asha
+ORD-10073,26-Apr-2025,DMart,Mumbai,West,Trail Mix 200g,44,"₹6,756",Neha
+ORD-10157,01-May-2025,Reliance Retail Pvt. Ltd.,delhi,North,Cold Brew 250ml,58,7270,Asha
+ORD-10380,02-Nov-2025,RELIANCE RETAIL,New Delhi,North,Green Tea 100g,132,28.2k,Asha
+ORD-10020,"Feb 25, 2025",reliance retail,pune,West,Green Tea 100g,66,Rs. 13746,Asha
+ORD-10227,2025-07-16,dmart,Hyderabad,South,Green Tea 100g,52,11.4k,Neha
+ORD-10114,16-Feb-2025,Nykaa,Pune,West,Cold Brew 250ml,69,7.7k,Rohan
+ORD-10188,2025-02-21,Zepto,New Delhi,North,Cold Brew 250ml,41,4606,Vikram
+ORD-10198,2025-02-27,Swiggy Instamart,mumbai,West,Trail Mix 200g,86,12911,N/A
+ORD-10275,08/01/2025,Reliance Retail Ltd,hyderabad,South,Cold Brew 250ml,59,6.8k,Rohan
+ORD-10266,2025-12-02,Nykaa,bengaluru,South,Cold Brew 250ml,91,11.2k,-
+ORD-10172,"Apr 08, 2025",swiggy instamart,hyderabad,South,Green Tea 100g,73,"₹15,366",N/A
+ORD-10340,29/08/2025,Big Basket,Pune,West,Cold Brew 250ml,108,13.1k,N/A
+ORD-10282,24/01/2025,RELIANCE RETAIL,Mumbai,West,Protein Bar,45,"₹3,398",N/A
+ORD-10072,2025-05-28,Big Basket, MUMBAI,West,Protein Bar,67,5.3k,Vikram
+ORD-10199,"Sep 08, 2025",Tata Consumer,delhi,North,Trail Mix 200g,95,"₹13,317",N/A
+ORD-10044,24/07/2025,ZEPTO,Pune,West,Oat Milk 1L,81,"₹14,172",Rohan
+ORD-10312,07-Feb-2025,Zepto,Delhi,North,Oat Milk 1L,67,"₹11,752",N/A
+ORD-10245,05/09/2025,meesho,New Delhi,North,Trail Mix 200g,98,14.3k,Neha
+ORD-10320,2025-02-10,Zepto,pune,West,Green Tea 100g,38,"₹7,386",Vikram
+ORD-10406,19/04/2025,tata consumer,Hyderabad,South,Green Tea 100g,78,Rs. 16647,Neha
+ORD-10411,"Feb 05, 2025",Meesho,Hyderabad,South,-,47,"₹6,745",Rohan
+ORD-10270,"Aug 14, 2025",RELIANCE RETAIL,Hyderabad,South,Protein Bar,76,"₹6,322",Asha
+ORD-10155,"Aug 07, 2025",Big Basket,pune,West,Trail Mix 200g,108,"₹15,336",Neha
+ORD-10356,25-Jun-2025,Big Basket, MUMBAI,West,Green Tea 100g,85,19170,N/A
+ORD-10262,22-Dec-2025,dmart,Hyderabad,South,Green Tea 100g,111,24989,Asha
+ORD-10222,10-May-2025,ZEPTO,hyderabad,South,-,80,11.8k,Vikram
+ORD-10332,20/09/2025,ZEPTO,Bengaluru,South,Oat Milk 1L,118,23.4k,Rohan
+ORD-10031,10/10/2025,BigBasket,Delhi,North,Oat Milk 1L,129,25317,Vikram
+ORD-10210,03/06/2025,meesho,delhi,North,Protein Bar,84,6.7k,Vikram
+ORD-10010,12/03/2025,DMart,Bangaluru,South,Protein Bar,61,"₹4,526",N/A
+ORD-10176,21-Jul-2025,Tata Consumer,Delhi,North,Cold Brew 250ml,43,5.2k,N/A
+ORD-10131,"Nov 30, 2025",reliance retail,Pune,West,Trail Mix 200g,97,Rs. 13824,Neha
+ORD-10260,2025-01-31,Tata Consumer,Delhi,North,Oat Milk 1L,99,17687,Vikram
+ORD-10184,23-May-2025,meesho,New Delhi,North,Protein Bar,62,"₹5,335",N/A
+ORD-10133,27-Jan-2025,DMart,bengaluru,South,Trail Mix 200g,82,"₹12,869",N/A
+ORD-10171,"Feb 19, 2025",meesho,Delhi,North,Protein Bar,64,4752,Vikram
+ORD-10299,15-Jul-2025,ZEPTO,hyderabad,South,Cold Brew 250ml,67,"₹8,403",Rohan
+ORD-10049,"Apr 16, 2025",Meesho,pune,West,Cold Brew 250ml,86,Rs. 10870,Neha
+ORD-10388,"Jul 18, 2025",Zepto Private Limited,Bengaluru,South,Oat Milk 1L,63,11.6k,Rohan
+ORD-10130,20/08/2025,tata consumer,Bangaluru,South,Oat Milk 1L,100,18.4k,N/A
+ORD-10110,07/08/2025,Reliance Retail Ltd,pune,West,Oat Milk 1L,75,15.2k,Asha
+ORD-10030,"Sep 08, 2025",ZEPTO,Bengaluru,South,Trail Mix 200g,86,"₹11,973",Vikram
+ORD-10083,02-Jan-2025,swiggy instamart,Hyderabad,South,Green Tea 100g,65,Rs. 13176,N/A
+ORD-10050,2025-10-03,Big Basket,Pune,West,Oat Milk 1L,89,"₹17,189",N/A
+ORD-10345,08-Mar-2025,Zepto,Bengaluru,South,Green Tea 100g,25,4916,Neha
+ORD-10024,22/03/2025,Meesho,Hyderabad,South,Trail Mix 200g,89,Rs. 14100,Rohan
+ORD-10128,"Nov 05, 2025",Big Basket,New Delhi,North,Protein Bar,110,8202,N/A
+ORD-10153,2025-07-17,D-Mart,pune,West,Oat Milk 1L,86,Rs. 15919,Rohan
+ORD-10249,"Jul 07, 2025",Tata Consumer,hyderabad,South,Protein Bar,86,6.7k,N/A
+ORD-10327,2025-11-06,swiggy instamart,Bengaluru,South,Oat Milk 1L,113,21970,N/A
+ORD-10273,2025-11-27,ZEPTO,pune,West,Green Tea 100g,78,"₹15,213",N/A
+ORD-10411,"Feb 05, 2025",Meesho,Hyderabad,South,-,47,"₹6,745",Rohan
+ORD-10068,2025-07-25,Meesho, MUMBAI,West,Cold Brew 250ml,57,7044,Asha
+ORD-10307,31-Mar-2025,Swiggy Instamart,Delhi,North,N/A,82,12061,Rohan
+ORD-10215,13-Jun-2025,meesho,mumbai,West,Oat Milk 1L,91,"₹18,436",Vikram
+ORD-10090,2025-03-16,Swiggy Instamart,Bengaluru,South,Oat Milk 1L,69,"₹13,491",N/A
+ORD-10326,09/06/2025,reliance retail,Bengaluru,South,Green Tea 100g,74,"₹16,028",N/A
+ORD-10242,16-Oct-2025,nykaa ,Hyderabad,South,Cold Brew 250ml,116,"₹13,696",Neha
+ORD-10076,"May 23, 2025",Meesho,hyderabad,South,Oat Milk 1L,84,"₹16,304",Neha
+ORD-10074,"Aug 28, 2025",Big Basket,N/A,West,Cold Brew 250ml,73,9.4k,N/A
+ORD-10100,2025-11-14,Zepto Private Limited,Pune,West,Cold Brew 250ml,110,14.1k,N/A
+ORD-10413,04/08/2025,RELIANCE RETAIL,Pune,West,Trail Mix 200g,118,17333,N/A
+ORD-10221,2025-12-24,BigBasket,Mumbai,West,Trail Mix 200g,93,14.3k,Vikram
+ORD-10284,"May 25, 2025",DMart,mumbai,West,Oat Milk 1L,77,"₹13,662",Rohan
+ORD-10376,02/05/2025,ZEPTO,hyderabad,South,Oat Milk 1L,42,Rs. 8230,Neha
+ORD-10138,2025-03-20,Nykaa Pvt Ltd,hyderabad,South,Oat Milk 1L,86,"₹17,049",Neha
+ORD-10321,"Jan 22, 2025",Zepto,New Delhi,North,Protein Bar,84,"₹6,638",Rohan
+ORD-10372,2025-11-16,Zepto Private Limited,New Delhi,North,Protein Bar,86,7344,Vikram
+ORD-10351,2025-04-13,meesho,New Delhi,North,Trail Mix 200g,68,Rs. 10654,Vikram
+ORD-10067,"May 26, 2025",Tata Consumer Products Ltd,Mumbai,West,Trail Mix 200g,71,10598,Neha
+ORD-10292,27-Dec-2025,Tata Consumer,Delhi,North,Green Tea 100g,94,20801,Neha
+ORD-10092,"Feb 07, 2025",bigbasket,hyderabad,South,Protein Bar,50,Rs. 4056,Neha
+ORD-10230,2025-05-07,tata consumer,hyderabad,South,Green Tea 100g,73,"₹14,482",Asha
+ORD-10363,31/07/2025,Reliance Retail Ltd, MUMBAI,West,Oat Milk 1L,89,15654,Neha
+ORD-10205,05/12/2025,Zepto,Mumbai,West,null,75,"₹8,884",Rohan
+ORD-10186,16-Mar-2025,D-Mart,pune,West,Green Tea 100g,65,14118,Vikram
+ORD-10355,2025-03-12,Tata Consumer Products Ltd,mumbai,West,Cold Brew 250ml,35,4310,Rohan
+ORD-10214,10-Oct-2025,ZEPTO,pune,West,Protein Bar,83,Rs. 6604,N/A
+ORD-10412,19/02/2025,DMart,delhi,North,Trail Mix 200g,83,12.6k,Rohan
+ORD-10217,02-Dec-2025,ZEPTO,pune,West,Trail Mix 200g,86,13815,N/A
+ORD-10379,16-May-2025,DMart,bengaluru,South,Trail Mix 200g,99,Rs. 13971,Vikram
+ORD-10094,05/01/2025,RELIANCE RETAIL,pune,West,Green Tea 100g,37,8074,Vikram
+ORD-10187,2025-10-15,Zepto,Hyderabad,South,Green Tea 100g,104,"₹22,526",Rohan
+ORD-10392,21-Oct-2025,Tata Consumer, MUMBAI,West,Cold Brew 250ml,71,9129,Neha
+ORD-10241,01/11/2025,Reliance Retail Ltd,null,South,Trail Mix 200g,86,13.2k,Neha
+ORD-10393,2025-03-14,Zepto Private Limited,pune,West,Trail Mix 200g,56,"₹7,944",Vikram
+ORD-10121,"Sep 20, 2025",DMart,bengaluru,South,Protein Bar,81,6.1k,Rohan
+ORD-10399,"Nov 20, 2025",tata consumer,Mumbai,West,Trail Mix 200g,87,12071,Rohan
+ORD-10280,08/08/2025,Tata Consumer Products Ltd,mumbai,West,Green Tea 100g,83,18.0k,Asha
+ORD-10095,2025-11-14,Swiggy Instamart,New Delhi,North,Protein Bar,81,6.2k,Neha
+ORD-10415,03/01/2025,dmart,Bangaluru,South,Protein Bar,54,"₹4,465",Asha
+ORD-10313,"Feb 17, 2025",Nykaa Pvt Ltd,Mumbai,West,Trail Mix 200g,61,Rs. 8913,Vikram
+ORD-10185,14-Oct-2025,swiggy instamart,Pune,West,Green Tea 100g,85,19.1k,Rohan
+ORD-10166,11-Apr-2025,bigbasket, MUMBAI,West,Green Tea 100g,56,"₹11,055",Vikram
+ORD-10051,"Dec 09, 2025",reliance retail,pune,West,Green Tea 100g,73,15769,Rohan
+ORD-10297,20-Apr-2025,D-Mart,delhi,North,Green Tea 100g,77,17226,Asha
+ORD-10194,"Jun 15, 2025",nykaa ,delhi,North,Oat Milk 1L,79,"₹14,730",Rohan
+ORD-10107,31/03/2025,Nykaa,Hyderabad,South,Green Tea 100g,104,Rs. 20477,Vikram
+ORD-10006,18/04/2025,Nykaa Pvt Ltd,Bangaluru,South,Green Tea 100g,58,"₹12,538",Vikram
+ORD-10401,2025-01-06,dmart,Bengaluru,South,Trail Mix 200g,1350,"₹270,000",Vikram
+ORD-10353,08/02/2025,nykaa , MUMBAI,West,Trail Mix 200g,46,"₹7,147",Neha
+ORD-10150,"Jun 23, 2025",RELIANCE RETAIL,Bangaluru,South,Trail Mix 200g,2050,"₹410,000",Vikram
+ORD-10265,"Aug 14, 2025",reliance retail, MUMBAI,West,Protein Bar,75,5958,Neha
+ORD-10365,04-Dec-2025,meesho, MUMBAI,West,Cold Brew 250ml,66,7567,Neha
+ORD-10059,01-Apr-2025,meesho,delhi,North,Oat Milk 1L,66,Rs. 13009,Rohan
+ORD-10089,22/12/2025,Tata Consumer,pune,West,Protein Bar,97,7511,Neha
+ORD-10201,26/06/2025,Tata Consumer,mumbai,West,Oat Milk 1L,85,"₹16,668",N/A
+ORD-10177,"Mar 12, 2025",RELIANCE RETAIL,Mumbai,West,Cold Brew 250ml,106,13.2k,Rohan
+ORD-10257,15/05/2025,Big Basket,Mumbai,West,Oat Milk 1L,70,12978,Vikram
+ORD-10016,13/08/2025,Big Basket,Pune,West,Green Tea 100g,99,20.0k,Vikram
+ORD-10276,12/02/2025,D-Mart,Pune,West,Oat Milk 1L,51,9.2k,Vikram
+ORD-10244,05/09/2025,Nykaa Pvt Ltd,Bengaluru,South,Cold Brew 250ml,101,"₹13,015",Neha
+ORD-10216,2025-10-11,Nykaa,mumbai,West,Green Tea 100g,111,"₹23,003",Rohan
+ORD-10269,2025-06-03,tata consumer,Bangaluru,South,Green Tea 100g,76,"₹15,033",Rohan
+ORD-10027,2025-04-20,Tata Consumer Products Ltd,Mumbai,West,Trail Mix 200g,90,13513,Neha
+ORD-10065,22-May-2025,Zepto,Delhi,North,Oat Milk 1L,87,"₹17,124",Neha
+ORD-10295,13/05/2025,Tata Consumer,Hyderabad,South,Trail Mix 200g,65,"₹10,401",N/A
+ORD-10113,01-Aug-2025,swiggy instamart,N/A,West,Oat Milk 1L,58,11.4k,Neha
+ORD-10203,"Apr 02, 2025",Nykaa Pvt Ltd,Bengaluru,South,Cold Brew 250ml,71,9192,Vikram
+ORD-10143,11/07/2025,Reliance Retail Pvt. Ltd.,Pune,West,Trail Mix 200g,75,"₹10,774",Asha
+ORD-10261,"Oct 23, 2025",D-Mart,pune,West,Protein Bar,88,"₹7,189",Asha
+ORD-10382,"Jul 04, 2025",Zepto Private Limited,Bangaluru,South,Green Tea 100g,69,"₹14,764",Neha
+ORD-10251,02/03/2025,Tata Consumer,delhi,North,Green Tea 100g,74,14.9k,Rohan
+ORD-10140,"Aug 14, 2025",Zepto,Bengaluru,South,Trail Mix 200g,69,10154,Vikram
+ORD-10294,2025-02-22,Zepto,Mumbai,West,Oat Milk 1L,69,12086,Neha
+ORD-10361,09-Sep-2025,meesho,Delhi,North,Cold Brew 250ml,109,12.7k,Rohan
+ORD-10406,19/04/2025,tata consumer,Hyderabad,South,Green Tea 100g,78,Rs. 16647,Neha
+ORD-10317,"Feb 16, 2025",Meesho,pune,West,Green Tea 100g,73,15678,Neha
+ORD-10190,31/03/2025,ZEPTO,hyderabad,South,Cold Brew 250ml,39,"₹5,005",Neha
+ORD-10417,"Jul 31, 2025",BigBasket,pune,West,Protein Bar,88,7.1k,N/A
+ORD-10021,26/01/2025,Meesho,Hyderabad,South,Cold Brew 250ml,74,"₹9,096",N/A
+ORD-10277,20/07/2025,nykaa ,hyderabad,South,Green Tea 100g,63,13413,Vikram
+ORD-10003,19-Feb-2025,tata consumer,mumbai,West,Oat Milk 1L,64,11886,N/A
+ORD-10314,21-Feb-2025,dmart,delhi,North,Cold Brew 250ml,42,"₹4,967",null
+ORD-10252,2025-03-12,dmart,Pune,West,Trail Mix 200g,52,Rs. 7783,Vikram
+ORD-10339,24-Apr-2025,nykaa ,bengaluru,South,Cold Brew 250ml,43,Rs. 5041,Rohan
+ORD-10409,23-Nov-2025,DMart,Hyderabad,South,Trail Mix 200g,109,Rs. 15091,N/A
+ORD-10040,07-Dec-2025,nykaa ,New Delhi,North,Oat Milk 1L,121,24472,
+ORD-10061,01-Jul-2025,nykaa ,pune,West,Protein Bar,100,8.4k,Rohan
+ORD-10054,27/01/2025,Meesho,Mumbai,West,Trail Mix 200g,79,"₹12,135",Asha
+ORD-10079,17/11/2025,Swiggy Instamart,hyderabad,South,Oat Milk 1L,101,19.0k,Neha
+ORD-10182,30/07/2025,Nykaa Pvt Ltd,Pune,West,Protein Bar,56,4.5k,Rohan
+ORD-10316,13/04/2025,Big Basket,Hyderabad,South,Oat Milk 1L,82,"₹15,924",N/A
+ORD-10398,2025-03-31,Meesho,hyderabad,South,Cold Brew 250ml,64,7410,Asha
+ORD-10103,24-May-2025,Meesho,hyderabad,South,Oat Milk 1L,48,Rs. 8438,Vikram
+ORD-10407,2025-09-03,tata consumer,pune,West,Oat Milk 1L,95,"₹17,215",Asha
+ORD-10105,11-Jan-2025,Tata Consumer,Delhi,North,Trail Mix 200g,48,6682,Vikram
+ORD-10135,08-Jun-2025,Nykaa,Hyderabad,South,Cold Brew 250ml,98,11.9k,N/A
+ORD-10123,"Jan 04, 2025",BigBasket,Bengaluru,South,Cold Brew 250ml,114,Rs. 13674,Vikram
+ORD-10120,"Mar 22, 2025",tata consumer,mumbai,West,Protein Bar,69,Rs. 5150,N/A
+ORD-10102,"Jul 09, 2025",Nykaa Pvt Ltd,Pune,West,Oat Milk 1L,66,13435,Asha
+ORD-10377,"Apr 14, 2025",reliance retail, MUMBAI,West,Green Tea 100g,69,14770,Neha
+ORD-10255,"Oct 17, 2025",bigbasket,New Delhi,North,Oat Milk 1L,71,"₹14,013",Asha
+ORD-10097,20-May-2025,swiggy instamart,hyderabad,South,Trail Mix 200g,67,10581,Neha
+ORD-10349,16-Aug-2025,RELIANCE RETAIL, MUMBAI,West,Oat Milk 1L,74,"₹13,791",Asha
+ORD-10093,24-Feb-2025,Zepto Private Limited,pune,West,Oat Milk 1L,71,12923,Neha
+ORD-10137,17/09/2025,tata consumer,bengaluru,South,Cold Brew 250ml,98,12270,Rohan
+ORD-10293,2025-12-13,DMart,hyderabad,South,Cold Brew 250ml,91,10569,Rohan
+ORD-10111,21-Nov-2025,nykaa ,Bangaluru,South,Trail Mix 200g,73,11.1k,N/A
+ORD-10181,17/01/2025,DMart,Delhi,North,Protein Bar,89,Rs. 7203,N/A
+ORD-10160,"Mar 04, 2025",BigBasket,pune,West,Protein Bar,73,5.5k,Asha
+ORD-10243,2025-10-13,ZEPTO,hyderabad,South,Trail Mix 200g,87,Rs. 13218,Rohan
+ORD-10091,15-Mar-2025,ZEPTO,pune,West,Trail Mix 200g,87,12.5k,N/A
+ORD-10283,20/10/2025,Swiggy Instamart,Bengaluru,South,Cold Brew 250ml,93,10933,Asha
+ORD-10038,2025-04-08,Tata Consumer Products Ltd,pune,West,Trail Mix 200g,71,"₹9,801",Neha
+ORD-10175,"May 28, 2025",Zepto Private Limited,bengaluru,South,Trail Mix 200g,90,12579,Rohan
+ORD-10383,15/11/2025,meesho,delhi,North,Trail Mix 200g,135,19420,Asha
+ORD-10344,2025-04-13,Reliance Retail Ltd, MUMBAI,West,Trail Mix 200g,66,"₹10,521",Vikram
+ORD-10204,2025-08-26,reliance retail,mumbai,West,Green Tea 100g,73,"₹15,408",Neha
+ORD-10047,"Nov 17, 2025",BigBasket,hyderabad,South,Oat Milk 1L,110,"₹20,028",Neha
+ORD-10147,2025-01-01,Nykaa Pvt Ltd,bengaluru,South,Oat Milk 1L,43,"₹8,320",Asha
+ORD-10127,29-Sep-2025,Tata Consumer Products Ltd,Hyderabad,South,Cold Brew 250ml,94,"₹11,298",Vikram
+ORD-10134,18-Mar-2025,Big Basket,Bangaluru,South,-,57,8.1k,N/A
+ORD-10358,2025-07-14,meesho,delhi,North,Trail Mix 200g,85,"₹13,490",N/A
+ORD-10004,10-Oct-2025,tata consumer,Pune,West,Cold Brew 250ml,83,10574,Asha
+ORD-10274,"Jul 04, 2025",Tata Consumer Products Ltd,Hyderabad,South,Cold Brew 250ml,89,11297,Asha
+ORD-10264,08/03/2025,Swiggy Instamart,Hyderabad,South,Trail Mix 200g,50,7.3k,N/A
+ORD-10180,2025-08-31,bigbasket,Mumbai,West,Trail Mix 200g,81,13.1k,Vikram
+ORD-10211,15/04/2025,D-Mart,delhi,North,Green Tea 100g,64,"₹13,075",Vikram
+ORD-10161,2025-12-31,Big Basket,Bangaluru,South,Protein Bar,101,"₹8,351",Vikram
+ORD-10117,15/11/2025,Zepto Private Limited,pune,West,Trail Mix 200g,110,"₹16,800",Neha
+ORD-10359,14/05/2025,Meesho, MUMBAI,West,Cold Brew 250ml,50,6149,Rohan
+ORD-10346,2025-11-02,Big Basket,pune,West,Trail Mix 200g,74,Rs. 11432,Vikram
+ORD-10112,2025-12-02,D-Mart,mumbai,West,Cold Brew 250ml,78,9691,N/A
+ORD-10403,21/08/2025,swiggy instamart,Pune,West,Oat Milk 1L,104,20966,Rohan
+ORD-10324,2025-07-16,swiggy instamart,pune,West,Green Tea 100g,67,"₹14,009",Rohan
+ORD-10195,21/12/2025,RELIANCE RETAIL,bengaluru,South,Green Tea 100g,95,"₹19,108",Rohan
+ORD-10034,09/12/2025,nykaa ,Bengaluru,South,Oat Milk 1L,117,21401,Vikram
+ORD-10132,2025-01-21,Tata Consumer Products Ltd,hyderabad,South,Protein Bar,63,4991,N/A
+ORD-10059,01-Apr-2025,meesho,delhi,North,Oat Milk 1L,66,Rs. 13009,Rohan
+ORD-10246,2025-12-30,tata consumer,Bengaluru,South,Cold Brew 250ml,122,15.0k,Rohan
+ORD-10014,07/06/2025,Reliance Retail Ltd, MUMBAI,West,Green Tea 100g,78,Rs. 16557,Asha
+ORD-10300,03-Apr-2025,Swiggy Instamart,pune,West,Green Tea 100g,95,18.4k,Rohan
+ORD-10235,2025-04-11,meesho,Hyderabad,South,Trail Mix 200g,79,11770,Neha
+ORD-10348,12/07/2025,tata consumer,Bengaluru,South,Cold Brew 250ml,90,10.9k,Asha
+ORD-10234,"Mar 16, 2025",BigBasket,bengaluru,South,Oat Milk 1L,86,"₹16,134",Vikram
+ORD-10397,10-Mar-2025,D-Mart,bengaluru,South,Green Tea 100g,55,Rs. 11882,Neha
+ORD-10173,26/10/2025,meesho,delhi,North,Protein Bar,68,5.3k,N/A
+ORD-10387,20/01/2025,reliance retail,pune,West,Green Tea 100g,30,5.9k,Rohan
+ORD-10124,22-Jan-2025,swiggy instamart, MUMBAI,West,Oat Milk 1L,44,Rs. 7795,N/A
+ORD-10394,27/11/2025,reliance retail,hyderabad,South,Oat Milk 1L,78,13794,Neha
+ORD-10247,2025-08-07,nykaa ,Bangaluru,South,Trail Mix 200g,107,"₹17,227",N/A
+ORD-10288,25/12/2025,Zepto Private Limited,Hyderabad,South,Oat Milk 1L,2775,"₹555,000",N/A
+ORD-10193,"Mar 31, 2025",Big Basket,hyderabad,South,Protein Bar,101,"₹8,223",Asha
+ORD-10226,15/03/2025,Reliance Retail Pvt. Ltd.,Delhi,North,Trail Mix 200g,69,10.2k,Rohan

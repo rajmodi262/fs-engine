@@ -1,0 +1,63 @@
+/* Bauhaus: primary colour as information. Kandinsky's form-colour pairs encode severity:
+   red square = high, yellow triangle = medium, blue circle = low. Geometry, no ornament. */
+:root {
+  --bg: #FFFFFF;
+  --surface: #ECECE7;
+  --ink: #161616;
+  --muted: #5B5B57;
+  --hi: #D42A1E;   /* red  */
+  --med: #F3BF1A;  /* yellow */
+  --low: #1C4F9E;  /* blue */
+  --ok: #1C4F9E;
+  --accent: #1C4F9E; --accent-ink: #FFFFFF;
+  --focus: #F3BF1A;
+  --link: #1C4F9E;
+
+  --font-display: "Bahnschrift", "Futura", "Century Gothic", "Segoe UI", sans-serif;
+  --font-body: "Bahnschrift", "Segoe UI", sans-serif;
+  --font-data: "Bahnschrift", "Segoe UI", sans-serif;
+  --display-track: -.015em;
+
+  --radius: 0; --radius-s: 0;
+  --rule: 3px solid #161616;
+  --tri: polygon(50% 0, 100% 100%, 0 100%);
+
+  --cmd-bg: #FFFFFF;
+  --trace-bg: #161616; --trace-ink: #FFFFFF;
+  --ev-bg: #ECECE7;
+  --field-bg: #FFFFFF; --field-border: 2px solid #161616;
+  --chip-bg: #FFFFFF; --chip-border: 2px solid #161616;
+  --btn-bg: #FFFFFF; --btn-ink: #161616; --btn-border: 2px solid #161616;
+  --lamp-off: #3A3A37; --lamp-radius: 0;
+  --log-rule: 3px solid #F3BF1A;
+  --ins-gap: 0; --ins-pad: 1rem .2rem 1.1rem;
+  --ins-border: 0; --ins-left: 0;
+  --dial-on: #161616; --dial-off: #D9D9D3; --dial-face: #FFFFFF;
+  --table-border: 2px solid #161616; --cell-rule: 1px solid #D0D0CA;
+  --th-bg: #161616; --th-ink: #FFFFFF;
+  --flag-bg: #FBE3E0;
+  --chart-bg: #FFFFFF;
+  --chart-1: #1C4F9E; --chart-2: #F3BF1A; --chart-flag: #D42A1E; --chart-grid: #E2E2DC;
+  --status-bg: #F3BF1A; --status-ink: #161616;
+}
+.trace .muted, .trace .meta, .rail li[data-state="idle"] { color: #A9A9A3; }
+.trace h2 { color: #F3BF1A; }
+.brand .mark i { width: .9rem; height: .9rem; }
+
+/* insights read as a list ruled by thick black lines, not cards */
+.insight { border-bottom: 3px solid #161616; }
+.insight:first-child { border-top: 3px solid #161616; }
+
+/* the confidence dial is a pie: a filled share of a circle */
+.dial::before { inset: 0; background: none; }
+.dial { background: conic-gradient(var(--dial-on) calc(var(--v) * 1turn), var(--dial-off) 0); }
+.dial b { background: #FFFFFF; padding: 0 .2rem; font-size: .75rem; }
+
+/* the composition: shape size = how many insights carry that severity */
+.composition span.c-hi { background: #D42A1E; }
+.composition span.c-med { background: #F3BF1A; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.composition span.c-low { background: #1C4F9E; border-radius: 50%; }
+.composition::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: #161616; }
+
+.look button[aria-pressed="true"] { background: #D42A1E; color: #FFFFFF; border-color: #D42A1E; }
+.tabs button[aria-selected="true"] { background: #1C4F9E; color: #FFFFFF; }

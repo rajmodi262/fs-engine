@@ -1,0 +1,12 @@
+{
+  "rows_written": 432,
+  "exact_duplicates": 12,
+  "planted_anomaly_order_ids": [
+    "ORD-10037",
+    "ORD-10150",
+    "ORD-10288",
+    "ORD-10401"
+  ],
+  "true_customers": 8,
+  "true_cities": 5
+}

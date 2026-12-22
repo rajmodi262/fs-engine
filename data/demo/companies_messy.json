@@ -1,0 +1,212 @@
+[
+ {
+  "company": "Zomato",
+  "sector": "Foodtech",
+  "hq_city": "N/A",
+  "founded": "2008",
+  "website": "https://www.zomato.com"
+ },
+ {
+  "company": "Swiggy",
+  "sector": "Food tech",
+  "hq_city": "Bengaluru",
+  "founded": "est. 2014",
+  "website": "swiggy.com"
+ },
+ {
+  "company": "Razorpay",
+  "sector": "fin-tech",
+  "hq_city": "bengaluru",
+  "founded": "2014.0",
+  "website": "www.razorpay.com"
+ },
+ {
+  "company": "Paytm (One97 Communications)",
+  "sector": "Financial technology",
+  "hq_city": "NOIDA",
+  "founded": "Founded 2010",
+  "website": "https://www.paytm.com"
+ },
+ {
+  "company": "PhonePe",
+  "sector": "Fintech",
+  "hq_city": "Bangalore",
+  "founded": "2015",
+  "website": "phonepe.com"
+ },
+ {
+  "company": "CRED",
+  "sector": "FinTech",
+  "hq_city": "Bengaluru",
+  "founded": null,
+  "website": "www.cred.club"
+ },
+ {
+  "company": "Zerodha",
+  "sector": "N/A",
+  "hq_city": "",
+  "founded": "2010.0",
+  "website": "https://www.zerodha.com"
+ },
+ {
+  "company": "Groww",
+  "sector": "Financial technology",
+  "hq_city": "Bangalore, Karnataka",
+  "founded": "Founded 2016",
+  "website": "groww.in"
+ },
+ {
+  "company": "BharatPe",
+  "sector": "Fintech",
+  "hq_city": "Delhi",
+  "founded": "2018",
+  "website": "www.bharatpe.com"
+ },
+ {
+  "company": "Pine Labs",
+  "sector": "FinTech",
+  "hq_city": "NOIDA",
+  "founded": null,
+  "website": "https://www.pinelabs.com"
+ },
+ {
+  "company": "Policybazaar",
+  "sector": "Insurtech",
+  "hq_city": "Gurgaon",
+  "founded": "2008.0",
+  "website": "policybazaar.com"
+ },
+ {
+  "company": "Meesho",
+  "sector": "",
+  "hq_city": "Bangalore, Karnataka",
+  "founded": "Founded 2015",
+  "website": "www.meesho.com"
+ },
+ {
+  "company": "Flipkart",
+  "sector": "E-commerce",
+  "hq_city": "Bangalore",
+  "founded": "2007",
+  "website": "https://www.flipkart.com"
+ },
+ {
+  "company": "Nykaa",
+  "sector": "Ecommerce",
+  "hq_city": "Mumbai",
+  "founded": "est. 2012",
+  "website": "nykaa.com"
+ },
+ {
+  "company": "Grofers",
+  "sector": "Quick commerce",
+  "hq_city": "Gurgaon",
+  "founded": "2013.0",
+  "website": "www.blinkit.com"
+ },
+ {
+  "company": "Ola",
+  "sector": "Mobility",
+  "hq_city": "Bangalore, Karnataka",
+  "founded": "Founded 2010",
+  "website": "https://www.olacabs.com"
+ },
+ {
+  "company": "Rapido",
+  "sector": "Mobility",
+  "hq_city": "N/A",
+  "founded": "2015",
+  "website": "rapido.bike"
+ },
+ {
+  "company": "Ola Electric",
+  "sector": "Electric vehicles",
+  "hq_city": "Bengaluru",
+  "founded": "est. 2017",
+  "website": "www.olaelectric.com"
+ },
+ {
+  "company": "Ather Energy",
+  "sector": "Electric vehicles",
+  "hq_city": "bengaluru",
+  "founded": "2013.0",
+  "website": "https://www.atherenergy.com"
+ },
+ {
+  "company": "Zoho",
+  "sector": "SaaS",
+  "hq_city": "Madras",
+  "founded": null,
+  "website": "zoho.com"
+ },
+ {
+  "company": "InMobi",
+  "sector": "",
+  "hq_city": "Bangalore",
+  "founded": "2007",
+  "website": "www.inmobi.com"
+ },
+ {
+  "company": "Byju's",
+  "sector": "Edtech",
+  "hq_city": "Bengaluru",
+  "founded": "est. 2011",
+  "website": "https://www.byjus.com"
+ },
+ {
+  "company": "Unacademy",
+  "sector": "Edtech",
+  "hq_city": "bengaluru",
+  "founded": "2015.0",
+  "website": "unacademy.com"
+ },
+ {
+  "company": "Dream11",
+  "sector": "Gaming",
+  "hq_city": "N/A",
+  "founded": "Founded 2008",
+  "website": "www.dream11.com"
+ },
+ {
+  "company": "ShareChat",
+  "sector": "Social media",
+  "hq_city": "Bangalore",
+  "founded": "2015",
+  "website": "https://www.sharechat.com"
+ },
+ {
+  "company": "Delhivery",
+  "sector": "Logistics",
+  "hq_city": "Gurugram",
+  "founded": null,
+  "website": "delhivery.com"
+ },
+ {
+  "company": "Urban Company",
+  "sector": "Home services",
+  "hq_city": "Gurgaon",
+  "founded": "2014.0",
+  "website": "www.urbancompany.com"
+ },
+ {
+  "company": "Cars24",
+  "sector": "Auto marketplace",
+  "hq_city": "",
+  "founded": "Founded 2015",
+  "website": "https://www.cars24.com"
+ },
+ {
+  "company": "Licious",
+  "sector": "N/A",
+  "hq_city": "Bangalore",
+  "founded": "2015",
+  "website": "licious.in"
+ },
+ {
+  "company": "Bundl Technologies (Swiggy)",
+  "sector": "Food tech",
+  "hq_city": "Bangalore",
+  "founded": "2014",
+  "website": "swiggy.com"
+ }
+]

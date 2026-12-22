@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fs-engine</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" id="theme-css" href="themes/bauhaus.css">
+<script src="vendor/plotly.min.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="command" id="command">
+  <a class="brand" href="./" aria-label="fs-engine home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>fs-engine</a>
+  <form id="ask-form" class="query" autocomplete="off">
+    <label class="sr" for="question">What should the engine find out?</label>
+    <textarea id="question" rows="1" placeholder="What should the engine find out?" required></textarea>
+    <div class="query-tools">
+      <label class="btn ghost" for="file-input">Attach file</label>
+      <input id="file-input" type="file" multiple accept=".csv,.tsv,.xlsx,.xls,.json,.parquet,.pdf,.txt,.md,.html" hidden>
+      <button class="btn primary" id="run-btn" type="submit">Run analysis</button>
+    </div>
+    <ul class="chips" id="attached" aria-label="Attached files"></ul>
+  </form>
+  <nav class="look" aria-label="Visual theme">
+    <button type="button" data-theme="bauhaus">Bauhaus</button>
+    <button type="button" data-theme="brutal">Brutal</button>
+    <button type="button" data-theme="deck">Control deck</button>
+  </nav>
+</header>
+
+<main class="deck">
+  <aside class="pane trace" aria-labelledby="trace-h">
+    <h2 id="trace-h">Agent</h2>
+    <ol class="rail" id="rail"></ol>
+    <div class="log" id="log" aria-live="polite"></div>
+    <details class="history">
+      <summary>Earlier runs</summary>
+      <ul id="history"></ul>
+    </details>
+  </aside>
+
+  <section class="pane canvas" id="canvas" aria-live="polite">
+    <div id="welcome" class="welcome">
+      <h1>Turn a question or a messy file into decisions you can check.</h1>
+      <p>The engine plans the research, collects and cleans the data, finds what is unusual, and writes insights that each point to their evidence.</p>
+      <div class="starters">
+        <h2>Try one</h2>
+        <ul id="starters"></ul>
+      </div>
+    </div>
+    <div id="working" class="working" hidden>
+      <p class="muted">Working on</p>
+      <h1 id="working-q"></h1>
+      <p class="working-stage"><span class="lamp" aria-hidden="true"></span><span id="working-stage">Starting</span></p>
+      <p id="working-last" class="muted"></p>
+    </div>
+    <div id="result" hidden>
+      <div class="headline">
+        <div class="composition" id="composition" aria-hidden="true"></div>
+        <div class="summary" id="summary"></div>
+      </div>
+      <h2 class="section-h">Insights</h2>
+      <ol class="insights" id="insights"></ol>
+      <div id="conflicts-wrap" hidden>
+        <h2 class="section-h">Where sources disagree</h2>
+        <ul class="conflicts" id="conflicts"></ul>
+      </div>
+      <div class="charts" id="charts"></div>
+      <div class="data">
+        <div class="data-bar">
+          <div class="tabs" role="tablist" aria-label="Table version">
+            <button role="tab" id="tab-clean" aria-selected="true" data-which="clean">Cleaned data</button>
+            <button role="tab" id="tab-raw" aria-selected="false" data-which="raw">Original data</button>
+          </div>
+          <label class="sr" for="table-q">Filter rows</label>
+          <input id="table-q" type="search" placeholder="Filter rows">
+          <span id="table-count" class="muted"></span>
+        </div>
+        <div class="table-wrap"><table id="table"></table></div>
+        <p class="legend muted"><span class="flag-swatch"></span> unusual record &nbsp; <span class="fill-swatch">ai</span> value filled by AI (hover for confidence)</p>
+      </div>
+      <form class="followup" id="followup">
+        <label for="followup-q">Ask a follow-up about this data</label>
+        <div class="followup-row">
+          <input id="followup-q" type="text" placeholder="e.g. Which city grew fastest?" required>
+          <button class="btn primary" type="submit">Ask</button>
+        </div>
+        <div id="answer" class="answer" aria-live="polite"></div>
+      </form>
+      <div class="exports" id="exports"></div>
+    </div>
+  </section>
+
+  <aside class="pane evidence" aria-labelledby="ev-h">
+    <h2 id="ev-h">Evidence</h2>
+    <div id="evidence"><p class="muted">Select any evidence tag on an insight to see the record, statistic or source behind it.</p></div>
+    <h2 class="section-h">Sources</h2>
+    <ul class="sources" id="sources"></ul>
+  </aside>
+</main>
+
+<footer class="status" id="status">
+  <span id="health"></span>
+  <span id="quality"></span>
+  <span id="usage"></span>
+</footer>
+</body>
+</html>
