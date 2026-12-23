@@ -25,7 +25,7 @@ flowchart LR
 
 ```powershell
 python -m uvicorn app.main:app --port 8000      # API + UI at http://localhost:8000, docs at /docs
-python scripts/selfcheck.py                     # 15 checks, ~1 min
+python scripts/selfcheck.py                     # 16 checks, ~1 min
 python scripts/selfcheck.py --offline           # + full agent run with no internet (~3.5 min)
 python scripts/dryrun.py companies|docs         # run a demo task on the live server, scored against its answer key
 python scripts/make_demo.py                     # messy sales file + answer key
@@ -110,6 +110,8 @@ erDiagram
 | File mode fully offline (Ollama 7B) | ~3.5 min |
 
 ## Known limits
+- **Spelling repair can join different values.** `fuzzy_groups` joins text that is 88% alike, so `Product A`, `Product B` and `Product C`, or `North Zone` and `South Zone`, become one value. Check the cleaning log before you trust totals per group.
+- Codes with leading zeros (PIN, phone) are read as numbers and lose the zeros; an unfinished last month looks like a fall in `trends`.
 - Research speed and volume are capped by the free tier: OpenRouter allows 50 requests/day (a research run uses ~25–40).
 - Entity resolution only merges names the model is confident about. Grofers → Blinkit and "Bundl Technologies (Swiggy)" → Swiggy are tested; obscure rebrands are not guaranteed.
 - `fuzzy_groups` skips columns with more than 6,000 distinct values (O(n²) comparison).
